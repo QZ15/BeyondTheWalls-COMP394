@@ -1,0 +1,6 @@
+Library/
+Temp/
+.env
+.env.*
+PRIVATE_PROJECT_ACCESS.txt
+*.7z.*
