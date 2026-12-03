@@ -19,7 +19,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Download, verify and prepare compiled game
         run: python3 Tools/prepare_pages.py Tools/playtest-release.json playtest.zip _site
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - uses: actions/deploy-pages@v5
