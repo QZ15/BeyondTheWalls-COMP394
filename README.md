@@ -2,7 +2,7 @@
 
 COMP394 Phase II by **Qasim Zaka**. Individual project.
 
-Beyond the Walls is a three-level stealth adventure through an occupied village, forest river crossing, and border outpost. Use cover, read patrol routes, collect supplies, disable the alarm, and reach the border. Keyboard and mouse controls include WASD, Shift to sprint, C or Ctrl to crouch, E to interact, right mouse to aim, left mouse to throw a stone, and Esc to pause.
+Beyond the Walls is a three-level stealth adventure through an occupied village, forest river crossing, and border outpost. Use cover, read patrol routes, collect supplies, disable the alarm, and reach the border. Keyboard and mouse controls include WASD, Shift to sprint, C to crouch, E to interact, right mouse to aim, left mouse to throw a stone, and Esc to pause.
 
 ## Downloads for assessment
 
